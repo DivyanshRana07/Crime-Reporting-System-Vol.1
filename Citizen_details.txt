@@ -1,0 +1,4 @@
+123456789012,00870087,Divyansh Rana,9897369111,div12@gmail.com,dehradun,2005/12/02,false
+123456123456,12345678,rudra,9897456222,rud123@gmail.com,doon,2005/06/06,false
+098765432109,abcdef,Aman,9897845673,aman12@gmail.com,ddun,2005/05/12,false
+234567890123,vamu0087,gola,1234567890,div@gmail.com,dehraudn,2002/02/02,false

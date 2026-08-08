@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: 'Segoe UI', Calibri, Arial, sans-serif; line-height: 1.6; color: #333; }
+        .cover-page { text-align: center; page-break-after: always; padding-top: 150px; }
+        .cover-title { font-size: 32px; font-weight: bold; color: #2E7D32; }
+        .cover-subtitle { font-size: 20px; color: #555; }
+        .cover-author { margin-top: 80px; font-size: 18px; }
+        .cover-date { margin-top: 10px; font-size: 16px; color: #777; }
+        h1, h2, h3 { color: #2E7D32; border-bottom: 2px solid #AED581; padding-bottom: 5px; }
+        h1 { font-size: 24px; }
+        h2 { font-size: 20px; }
+        h3 { font-size: 16px; font-weight: bold; }
+        p { text-align: justify; }
+        ul { list-style-type: disc; margin-left: 20px; }
+        li { margin-bottom: 10px; }
+        strong { color: #1B5E20; }
+        .screenshot-box { border: 2px dashed #ccc; padding: 20px; text-align: center; margin: 20px 0; background-color: #f9f9f9; }
+        .screenshot-caption { font-style: italic; color: #666; margin-top: 10px; }
+        .page-break { page-break-after: always; }
+        .toc { border: 1px solid #ddd; background-color: #fafafa; padding: 15px; margin-bottom: 30px; }
+        .toc h2 { border-bottom: none; }
+        .toc ul { list-style-type: none; padding-left: 0; }
+        .toc ul li { margin-bottom: 5px; }
+        .toc a { text-decoration: none; color: #2E7D32; }
+    </style>
+</head>
+<body>
+    <div class="cover-page">
+        <div class="cover-title">PROJECT REPORT</div>
+        <div class="cover-subtitle">Console-Based Crime Reporting System</div>
+        <div style="margin-top: 50px;">
+            <p style="font-size: 100px; color: #2E7D32; margin: 0;">🛡️</p>
+        </div>
+        <div class="cover-author">
+            <p><strong>By: [Your Name]</strong></p>
+            <p>[Your ID / Course Name]</p>
+        </div>
+        <div class="cover-date">
+            October 12, 2025
+        </div>
+    </div>
+
+    <div class="toc">
+        <h2>Table of Contents</h2>
+        <ul>
+            <li><a href="#introduction">1. Introduction</a></li>
+            <li><a href="#core-functionalities">2. Core Functionalities & User Modules</a></li>
+            <li><a href="#technical-architecture">3. Technical Architecture</a></li>
+            <li><a href="#advantages">4. Key Advantages</a></li>
+            <li><a href="#screenshots">5. Working Samples (Screenshots)</a></li>
+            <li><a href="#conclusion">6. Conclusion & Future Scope</a></li>
+        </ul>
+    </div>
+
+    <h1 id="introduction">1. Introduction</h1>
+    <p>
+        The Console-Based Crime Reporting System is a robust Java application engineered to streamline the management of criminal incident reports. It establishes a secure, role-based ecosystem for three key user groups: <strong>Citizens</strong>, <strong>Police Officers</strong>, and <strong>Administrators</strong>. By leveraging a straightforward text-based interface and a resilient flat-file storage system, the application offers a lightweight, portable, and offline-capable solution for organized crime logging and case management.
+    </p>
+    <p>
+        This project serves not only as an effective academic demonstration of core software engineering principles but also as a functional prototype for a real-world, large-scale public safety platform. Its primary objective is to provide an organized, efficient, and secure method for logging, tracking, and managing crime reports from submission to resolution.
+    </p>
+
+    <div class="page-break"></div>
+
+    <h1 id="core-functionalities">2. Core Functionalities & User Modules</h1>
+    <p>
+        The system's architecture is built on a foundation of strict role-based access control, ensuring that users can only access functionalities relevant to their designated roles.
+    </p>
+
+    <h3>Citizen Module: The Frontline Reporters</h3>
+    <ul>
+        <li><strong>Secure Registration & Login:</strong> Citizens create accounts and log in using a 12-digit Adhaar ID. All inputs are rigorously validated to maintain data integrity from the point of entry.</li>
+        <li><strong>Comprehensive Crime Reporting:</strong> A user-friendly, step-by-step process allows citizens to file detailed reports, capturing critical information such as the crime type, location, date, description, and details of any victims, suspects, or witnesses.</li>
+        <li><strong>Personal Case Tracking:</strong> Citizens can view a clean, tabular summary of all cases they have personally reported and select any Case ID to access a full "A-to-Z" detail page, tracking the case status and assigned officer.</li>
+    </ul>
+
+    <h3>Police Officer Module: The Investigators</h3>
+    <ul>
+        <li><strong>Secure & Designated Access:</strong> Officers log in with their unique 12-digit Officer ID and password to access their private dashboard.</li>
+        <li><strong>Targeted Case Dashboard:</strong> The dashboard displays a summary of only those cases specifically assigned to them, ensuring focus and confidentiality. Full case details are available upon selection.</li>
+        <li><strong>Dynamic Case Status Management:</strong> Officers can update the status of their assigned cases (e.g., from "Pending" to "Investigating" or "Resolved"), providing real-time progress updates within the system.</li>
+    </ul>
+
+    <h3>Admin Module: System Oversight & Control</h3>
+    <ul>
+        <li><strong>Top-Level Access:</strong> A single administrator has privileged access to oversee the entire system.</li>
+        <li><strong>Personnel Management:</strong> The admin can view a complete, detailed list of all registered police officers, including their Adhaar ID, name, contact information, and other details.</li>
+        <li><strong>System-Wide Report Auditing:</strong> The admin has a global view of every crime report filed. This feature is crucial for monitoring system activity, identifying trends, and ensuring all cases are addressed.</li>
+        <li><strong>Case Assignment Authority:</strong> A critical administrative function, allowing the admin to assign any unassigned case to an available officer, ensuring a balanced workload and timely investigations.</li>
+        <li><strong>System Maintenance:</strong> The admin can archive and clear all cases marked as "Completed" or "Resolved," ensuring the system remains efficient and clutter-free.</li>
+    </ul>
+    
+    <div class="page-break"></div>
+
+    <h1 id="technical-architecture">3. Technical Architecture</h1>
+    <p>The system is built on a foundation of simplicity and robustness, making it both reliable and easy to maintain.</p>
+    <ul>
+        <li><strong>Language:</strong> The entire application is written in <strong>Java</strong>, leveraging its object-oriented principles to create a modular and scalable codebase.</li>
+        <li><strong>User Interface:</strong> The system operates through a <strong>console-based interface</strong>, which ensures maximum portability and minimal resource consumption.</li>
+        <li><strong>Data Persistence:</strong> All data is stored in local <strong>flat text files</strong> (`.txt`). This approach guarantees offline functionality and removes the dependency on external database systems.</li>
+        <li><strong>Data Integrity:</strong> A custom <strong>`|~|` delimiter</strong> is used to separate data fields within the text files. This is a critical feature that prevents data corruption, which often occurs when using common delimiters like commas that may appear in user-provided descriptions or addresses.</li>
+        <li><strong>Input Validation:</strong> A dedicated `InputValidator` class enforces strict rules on all user inputs, ensuring that IDs, phone numbers, and names conform to predefined formats, thus maintaining high data quality.</li>
+    </ul>
+
+    <h1 id="advantages">4. Key Advantages</h1>
+    <ul>
+        <li><strong>Offline Capability:</strong> The system's reliance on local files makes it fully functional without an internet connection, ensuring reliability in any operational environment.</li>
+        <li><strong>High Data Integrity:</strong> The combination of a unique data delimiter and strict input validation protects against data corruption and user error.</li>
+        <li><strong>Secure Role-Based Access:</strong> By strictly separating user modules, the system ensures that sensitive operations are protected and users only see the data relevant to them.</li>
+        <li><strong>Portability & Low Footprint:</strong> As a console application with no external dependencies, the system can run on any machine with a Java Runtime Environment (JRE).</li>
+        <li><strong>Scalable Foundation:</strong> The object-oriented design allows for future expansion, such as the integration of a graphical user interface (GUI) or a database backend, without requiring a complete rewrite.</li>
+    </ul>
+
+    <div class="page-break"></div>
+    
+    <h1 id="screenshots">5. Working Samples (Screenshots)</h1>
+
+    <div class="screenshot-box">
+        <strong>[Insert Screenshot of Main Menu Here]</strong>
+        <div class="screenshot-caption"><strong>Figure 1:</strong> The main menu, providing clear, role-based entry points for all users.</div>
+    </div>
+
+    <div class="screenshot-box">
+        <strong>[Insert Screenshot of Input Validation Here]</strong>
+        <div class="screenshot-caption"><strong>Figure 2:</strong> The robust input validation in action during citizen registration, rejecting an invalid ID and prompting for a correct one.</div>
+    </div>
+
+    <div class="screenshot-box">
+        <strong>[Insert Screenshot of Admin's Officer View Here]</strong>
+        <div class="screenshot-caption"><strong>Figure 3:</strong> The administrator's detailed view of all registered police officers, presented in a clean, tabular format.</div>
+    </div>
+    
+    <div class="screenshot-box">
+        <strong>[Insert Screenshot of Summary & Detailed Report View Here]</strong>
+        <div class="screenshot-caption"><strong>Figure 4:</strong> A two-part view showing the initial summary of crime reports, followed by the "A-to-Z" detailed view of a selected case.</div>
+    </div>
+
+    <div class="screenshot-box">
+        <strong>[Insert Screenshot of Admin Assigning a Case Here]</strong>
+        <div class="screenshot-caption"><strong>Figure 5:</strong> The admin assigning a case to an officer, followed by the system's success confirmation.</div>
+    </div>
+
+    <h1 id="conclusion">6. Conclusion & Future Scope</h1>
+    <p>
+        The Console-Based Crime Reporting System successfully achieves its objective of providing a simple, secure, and effective platform for managing crime reports. Its robust design, focus on data integrity, and clear separation of user roles make it a powerful tool for its intended applications.
+    </p>
+    <p>
+        Looking forward, the system is well-positioned for future enhancements, including:
+    </p>
+    <ul>
+        <li><strong>GUI Implementation:</strong> Migrating the user interface to a graphical framework like JavaFX or Swing to enhance user experience.</li>
+        <li><strong>Database Integration:</strong> Upgrading the data persistence layer from flat files to a relational database (e.g., MySQL, PostgreSQL) to support larger datasets and more complex queries.</li>
+        <li><strong>Web-Based Application:</strong> Evolving the project into a full-fledged web application to provide remote access for all user roles.</li>
+    </ul>
+</body>
+</html>
